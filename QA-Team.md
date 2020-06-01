@@ -26,7 +26,5 @@ At this point, when a new PR merged to the qa branch, you will be notified to ru
 
 ### Team Lead Workflow
 
-#### WebSPA App QA Team Lead
-
 1. If the latest merge on the qa from feature/bug branches tests fail, reverts back the branch to the previous state. And sends a report to the Dev Team. 
 2. If the latest merge on the qa from feature/bug branches tests succeed, creates a pull reqest to the dev branch.
