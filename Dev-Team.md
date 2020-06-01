@@ -10,7 +10,7 @@
 
 Note: The api/oar.apigateways.web directory is sent by the root project dev team. You don't change this directory. But, you use this directory for creating your typescript types(models). Also, this directory contains a Mock API server. You don't need the real API server. You only know this directory.
 
-#### First Time Workflow for the Team member
+### First Time Workflow for the Team member
 1. Clone this repository to your local machine.
 2. Open project folder in vscode.
 3. Open git bash terminal on vscode.
